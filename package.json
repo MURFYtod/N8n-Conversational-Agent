@@ -1,0 +1,31 @@
+{
+  "name": "n8n-ai-research-agent",
+  "version": "1.0.0",
+  "description": "An n8n workflow that creates an AI-powered research agent using Perplexity AI and OpenRouter",
+  "main": "workflow.json",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/n8n-ai-research-agent.git"
+  },
+  "keywords": [
+    "n8n",
+    "workflow",
+    "ai",
+    "research",
+    "perplexity",
+    "openrouter",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/n8n-ai-research-agent/issues"
+  },
+  "homepage": "https://github.com/yourusername/n8n-ai-research-agent#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
